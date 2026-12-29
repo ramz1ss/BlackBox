@@ -1,4 +1,6 @@
-# BlackBox by RAMZISS
+![BlackBox by RAMZISS — The flight recorder for AI coding agents](assets/blackbox.webp)
+
+# BlackBox
 
 **Independent plugin for Grok Build** · [MIT](LICENSE) · Python 3.10+ · Git · No extra API key
 
@@ -35,6 +37,8 @@ grok inspect --json
 Open a fresh Grok Build session in a trusted Git project with at least one commit. Check /plugins for BlackBox and /skills for its skill. The commands may appear with a plugin prefix. Use the displayed names or ask in plain English.
 
 > Use BlackBox to start task cart-tax before editing. Only cart.py and tests/* are in scope. Check that tax rounds correctly and that an empty cart totals zero. Run the relevant local tests, record the actual outcomes, save a checkpoint and show the receipt.
+
+![A passing result becomes stale after a code edit and needs to be checked again](assets/evidence.webp)
 
 ## Command guide
 
