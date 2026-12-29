@@ -1,8 +1,20 @@
 ![BlackBox by RAMZISS — The flight recorder for AI coding agents](assets/blackbox.webp)
 
+<p align="center">
+  <a href="#install-from-github"><img src="assets/badges/plugin.svg" alt="PLUGIN Grok Build" height="28"></a>
+  <a href=".grok-plugin/marketplace.json"><img src="assets/badges/version.svg" alt="VERSION 0.1.1" height="28"></a>
+  <a href="LICENSE"><img src="assets/badges/license.svg" alt="LICENSE MIT" height="28"></a>
+  <a href="external_plugins/blackbox/tests/test_blackbox.py"><img src="assets/badges/tests.svg" alt="LINUX TESTS 11 passed" height="28"></a>
+  <br>
+  <a href="#try-the-recorder-without-grok"><img src="assets/badges/python.svg" alt="PYTHON 3.10+" height="28"></a>
+  <a href="#command-guide"><img src="assets/badges/commands.svg" alt="COMMANDS 9" height="28"></a>
+  <a href="external_plugins/blackbox/skills/blackbox/SKILL.md"><img src="assets/badges/skills.svg" alt="SKILLS 1" height="28"></a>
+  <a href="#what-the-evidence-means"><img src="assets/badges/storage.svg" alt="STORAGE Local" height="28"></a>
+</p>
+
 # BlackBox
 
-**Independent plugin for Grok Build** · [MIT](LICENSE) · Python 3.10+ · Git · No extra API key
+Independent plugin for Grok Build. No extra API key required.
 
 **What worked? What failed? What changed since the last passing check?**
 
