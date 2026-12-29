@@ -1,0 +1,13 @@
+{
+  "name": "blackbox",
+  "version": "0.1.1",
+  "description": "Record Git task checkpoints and reported test results, flag stale evidence and unexpected paths, and prepare recovery notes.",
+  "author": {
+    "name": "RAMZISS"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ramziss blackbox",
+    "ramziss-blackbox"
+  ]
+}
